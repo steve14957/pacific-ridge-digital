@@ -1902,7 +1902,47 @@ a {
         width: 120px;
     }
 }
+/* ========================================
+   Footer Certification Logos
+   ======================================== */
 
+.footer-certifications {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer-certification-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 12px;
+}
+
+.footer-certification-logo {
+    display: block;
+    width: 80px;
+    height: auto;
+}
+
+.footer-certification-text {
+    color: #ffb347;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+/* Footer Certifications - Mobile */
+
+@media (max-width: 600px) {
+    .footer-certification-logo {
+        width: 65px;
+    }
+
+    .footer-certification-logos {
+        gap: 20px;
+    }
+}
 
 
 
