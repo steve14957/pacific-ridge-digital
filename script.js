@@ -63,3 +63,42 @@ document.addEventListener("DOMContentLoaded", function () {
         }
     });
 });
+// ===== State of Oregon Footer Certifications =====
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const footer = document.querySelector(".site-footer");
+
+    if (!footer) return;
+
+    const certifications = document.createElement("div");
+
+    certifications.className = "footer-certifications";
+
+    certifications.innerHTML = `
+        <div class="footer-certification-logos">
+
+            <img src="/assets/images/VBE-Large.png"
+                 alt="Oregon Certified Veteran Business Enterprise"
+                 class="footer-certification-logo"
+                 width="374"
+                 height="325">
+
+            <img src="/assets/images/ESB-Large.png"
+                 alt="Oregon Certified Emerging Small Business"
+                 class="footer-certification-logo"
+                 width="374"
+                 height="325">
+
+        </div>
+
+        <p class="footer-certification-text">
+            Oregon Certified VBE &amp; ESB
+            <br>
+            COBID Certification #16543
+        </p>
+    `;
+
+    footer.prepend(certifications);
+
+});
