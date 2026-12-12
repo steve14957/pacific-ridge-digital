@@ -1842,11 +1842,10 @@ a {
 }
 
 .certifications-grid {
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 280px));
     justify-content: center;
-    align-items: flex-start;
-    flex-wrap: wrap;
+    align-items: start;
     gap: 40px;
     margin: 25px auto;
 }
@@ -1888,11 +1887,10 @@ a {
         padding: 40px 15px;
     }
 
-    .certifications-grid {
-        flex-direction: column;
-        align-items: center;
-        gap: 30px;
-    }
+.certifications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
 
     .certification-item {
         flex: none;
